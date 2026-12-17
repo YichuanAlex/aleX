@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="228" viewBox="0 0 440 228" role="img">
-<title>主分支提交 · 1 · 2026-11-18 – 2026-12-17 UTC</title>
+<title>主分支提交 · 2 · 2026-11-18 – 2026-12-17 UTC</title>
 <rect x=".5" y=".5" width="439" height="227" rx="17" fill="#fcfcff" stroke="#dedfeb"/>
 <g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
 <g transform="translate(24 21)" stroke="#067e78" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -7,7 +7,7 @@
 </g>
 <text x="58" y="39" font-size="18" font-weight="600" fill="#171934">主分支提交</text>
 <text x="414" y="38" text-anchor="end" font-size="13" font-weight="600" letter-spacing="1" fill="#5d647e">近 30 天</text>
-<text x="24" y="85" fill="#171934" font-size="38" font-weight="650">1</text>
+<text x="24" y="85" fill="#171934" font-size="38" font-weight="650">2</text>
 <path d="M28 104H412" stroke="#dedfeb" stroke-dasharray="3 5"/>
 <path d="M28 142.5H412" stroke="#dedfeb" stroke-dasharray="3 5"/>
 <path d="M28 181H412" stroke="#dedfeb" stroke-dasharray="3 5"/>
