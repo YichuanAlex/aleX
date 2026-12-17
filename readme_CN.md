@@ -11,11 +11,33 @@
   <a href="./README.md">English</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/YichuanAlex/aleX/stargazers"><img src="https://img.shields.io/github/stars/YichuanAlex/aleX?style=flat&amp;label=Stars&amp;labelColor=25223B&amp;color=7844D5&amp;logo=github&amp;logoColor=white" alt="GitHub Star 数"></a>
+  <a href="https://github.com/YichuanAlex/aleX/forks"><img src="https://img.shields.io/github/forks/YichuanAlex/aleX?style=flat&amp;label=Forks&amp;labelColor=25223B&amp;color=7140CE&amp;logo=github&amp;logoColor=white" alt="GitHub Fork 数"></a>
+  <a href="https://github.com/YichuanAlex/aleX/graphs/contributors"><img src="https://img.shields.io/github/contributors/YichuanAlex/aleX?style=flat&amp;label=Contributors&amp;labelColor=25223B&amp;color=7844D5&amp;logo=github&amp;logoColor=white" alt="贡献者人数"></a>
+  <a href="https://github.com/YichuanAlex/aleX/commits/main/"><img src="https://img.shields.io/github/last-commit/YichuanAlex/aleX?style=flat&amp;label=Last%20commit&amp;labelColor=25223B&amp;color=6941C6&amp;logo=github&amp;logoColor=white" alt="最近提交"></a>
+</p>
+
 # aleX
 
 aleX 是一款适用于 macOS、Windows 和 Linux 的桌面应用，可以实时转写和翻译对话。你可以照常用腾讯会议、Zoom 或 Teams 开会，在旁边的 aleX 窗口看转写和译文。想确认刚才说了什么，直接提问，aleX 会结合本场对话和你选的资料回答。
 
-过几天，如果还记得当时的决定，却想不起是哪次会说的，可以跨会话搜索，回到那段原话。
+「第一版的试用范围是怎么定的？」想不起是哪次会聊过这件事，可以在「对话检索」里直接问。点击回答里的引用编号，就能回到那段原话。
+
+<p align="center">
+  <a href="https://alexalwayswithme.com/product-ui/index.html?scene=search&amp;lang=zh&amp;theme=light">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/demo/search-zh-dark.png">
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/demo/search-zh-light.png">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/demo/search-zh-dark.webp">
+      <img src="./assets/demo/search-zh-light.webp" width="100%" alt="在历史对话中搜索试用范围，点开引用，核对原始发言。">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://alexalwayswithme.com/product-ui/index.html?scene=search&amp;lang=zh&amp;theme=light"><strong>试用对话检索 ↗</strong></a> · Mac 版演示，使用示例对话
+</p>
 
 ## 快速上手
 
@@ -46,7 +68,14 @@ aleX 是一款适用于 macOS、Windows 和 Linux 的桌面应用，可以实时
 
 这场上线讨论里，研发同事提议周四评审。两个接口分别由谁负责？评审前要准备哪些材料？aleX 把这两个还没说清的问题放在发言下方，方便你当场追问。
 
-![官网 Mac 版会议示例。左侧是发言和追问建议，右侧是草稿、资料和会议问答。](./assets/screenshots/meeting-zh-dark.png)
+<p align="center">
+  <a href="https://alexalwayswithme.com/product-ui/index.html?scene=meeting&amp;lang=zh&amp;theme=light">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/screenshots/meeting-zh-dark.png">
+      <img src="./assets/screenshots/meeting-zh-light.png" width="100%" alt="官网 Mac 版会议示例。左侧是发言和追问建议，右侧是草稿、资料和会议问答。">
+    </picture>
+  </a>
+</p>
 
 **开会时**，译文显示在每段发言下方。没听懂刚才那句话，可以点「解释最新发言」。想知道已经定了哪些事，可以在「会议问答」里直接问。中途休息时，点「暂停录音」，回来后点「继续录音」。
 
@@ -60,7 +89,14 @@ aleX 是一款适用于 macOS、Windows 和 Linux 的桌面应用，可以实时
 
 面试前，填好公司、岗位和职位描述，选中简历和项目复盘。遇到这个问题，aleX 建议先讲用户最需要完成的任务。接着就能用复盘里的具体经历，说明哪些依赖影响了交付范围，试用反馈又让团队改了什么。
 
-![官网 Mac 版面试示例。左侧展示关于第一版交付范围的提问和回答提示，右侧可查看资料、记草稿或添加截图。](./assets/screenshots/interview-zh-light.png)
+<p align="center">
+  <a href="https://alexalwayswithme.com/product-ui/index.html?scene=interview&amp;lang=zh&amp;theme=light">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/screenshots/interview-zh-dark.png">
+      <img src="./assets/screenshots/interview-zh-light.png" width="100%" alt="官网 Mac 版面试示例。左侧展示关于第一版交付范围的提问和回答提示，右侧可查看资料、记草稿或添加截图。">
+    </picture>
+  </a>
+</p>
 
 碰到编程题，可以把题干和测试用例分成几张截图一起发，再补一句「用 Python，额外空间保持常数级」。继续追问时，aleX 会参考本场选中的资料和最近几轮回答。
 
@@ -84,21 +120,30 @@ aleX 是一款适用于 macOS、Windows 和 Linux 的桌面应用，可以实时
 - **窗口操作**　用 **A−** 和 **A+** 调整字号。按 <kbd>⌘</kbd> + <kbd>4</kbd>（macOS）或 <kbd>Ctrl</kbd> + <kbd>4</kbd>（Windows、Linux）隐藏或显示窗口。
 - **屏幕共享**　在支持的系统上，隐私显示功能会请求系统将 aleX 窗口排除在共享画面之外。共享前可在会议软件里预览对方看到的画面。
 
-## 品牌资源
+## Star 趋势与提交活动
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/alex-horizontal-reverse.svg">
-    <img src="./assets/brand/alex-horizontal-color.svg" width="200" alt="aleX 横向标识">
-  </picture>
+  <a href="https://www.star-history.com/?repos=YichuanAlex%2FaleX&amp;type=date&amp;legend=top-left">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YichuanAlex/aleX/readme-stats/assets/stats/stars-zh-dark.svg">
+      <img width="49%" src="https://raw.githubusercontent.com/YichuanAlex/aleX/readme-stats/assets/stats/stars-zh-light.svg" alt="近 30 天 Star 变化，点击查看交互图表。">
+    </picture>
+  </a>
+  <a href="https://github.com/YichuanAlex/aleX/graphs/commit-activity">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YichuanAlex/aleX/readme-stats/assets/stats/commits-zh-dark.svg">
+      <img width="49%" src="https://raw.githubusercontent.com/YichuanAlex/aleX/readme-stats/assets/stats/commits-zh-light.svg" alt="近 30 天主分支每日提交，点击查看 GitHub 统计。">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-  <a href="./assets/brand/alex-mark-color.svg">图形标</a> ·
-  <a href="./assets/brand/alex-horizontal-color.svg">浅色背景标识</a> ·
-  <a href="./assets/brand/alex-horizontal-reverse.svg">深色背景标识</a> ·
-  <a href="./assets/aleX-Lockup-2560x1440.png">封面原图</a>
+  <a href="https://www.star-history.com/?repos=YichuanAlex%2FaleX&amp;type=date&amp;legend=top-left">查看 Star 历史 ↗</a> ·
+  <a href="https://github.com/YichuanAlex/aleX/graphs/commit-activity">提交活动 ↗</a> ·
+  <a href="https://github.com/YichuanAlex/aleX/graphs/contributors">贡献者 ↗</a>
 </p>
+
+图表按 UTC 日期每天更新。Star 曲线按当前收藏者的加星日期累计，提交图只统计 `main` 分支。
 
 ---
 

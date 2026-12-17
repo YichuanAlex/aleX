@@ -11,11 +11,33 @@
   <a href="./readme_CN.md">简体中文</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/YichuanAlex/aleX/stargazers"><img src="https://img.shields.io/github/stars/YichuanAlex/aleX?style=flat&amp;label=Stars&amp;labelColor=25223B&amp;color=7844D5&amp;logo=github&amp;logoColor=white" alt="GitHub stars"></a>
+  <a href="https://github.com/YichuanAlex/aleX/forks"><img src="https://img.shields.io/github/forks/YichuanAlex/aleX?style=flat&amp;label=Forks&amp;labelColor=25223B&amp;color=7140CE&amp;logo=github&amp;logoColor=white" alt="GitHub forks"></a>
+  <a href="https://github.com/YichuanAlex/aleX/graphs/contributors"><img src="https://img.shields.io/github/contributors/YichuanAlex/aleX?style=flat&amp;label=Contributors&amp;labelColor=25223B&amp;color=7844D5&amp;logo=github&amp;logoColor=white" alt="Repository contributors"></a>
+  <a href="https://github.com/YichuanAlex/aleX/commits/main/"><img src="https://img.shields.io/github/last-commit/YichuanAlex/aleX?style=flat&amp;label=Last%20commit&amp;labelColor=25223B&amp;color=6941C6&amp;logo=github&amp;logoColor=white" alt="Last commit"></a>
+</p>
+
 # aleX
 
 aleX transcribes and translates conversations on macOS, Windows and Linux. Keep your call open in Zoom, Teams or Google Meet. In a separate window, aleX shows what people are saying and answers questions using the conversation and the files you choose.
 
-When you remember a decision but forget which call it came from, you can search across sessions and open the exact passage.
+“What did we agree on for the pilot?” Ask once across your saved conversations, then click the citation to read the original exchange.
+
+<p align="center">
+  <a href="https://alexalwayswithme.com/product-ui/index.html?scene=search&amp;lang=en&amp;theme=light">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/demo/search-en-dark.png">
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/demo/search-en-light.png">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/demo/search-en-dark.webp">
+      <img src="./assets/demo/search-en-light.webp" width="100%" alt="Search saved conversations for the pilot decision, then open the cited transcript.">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://alexalwayswithme.com/product-ui/index.html?scene=search&amp;lang=en&amp;theme=light"><strong>Try conversation search ↗</strong></a> · Mac demo with sample conversations
+</p>
 
 ## Get started
 
@@ -46,7 +68,14 @@ Open **Settings → Custom API**, choose a provider template and enter your API 
 
 Sam proposes a date for the review. Just below that line, aleX suggests two questions to ask before everyone leaves the call. Who owns each API? What needs to be ready by Thursday?
 
-![Meeting in the Mac demo. The transcript and a suggested follow-up are on the left. A draft and Meeting Q&A are on the right.](./assets/screenshots/meeting-en-dark.png)
+<p align="center">
+  <a href="https://alexalwayswithme.com/product-ui/index.html?scene=meeting&amp;lang=en&amp;theme=light">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/screenshots/meeting-en-dark.png">
+      <img src="./assets/screenshots/meeting-en-light.png" width="100%" alt="Meeting in the Mac demo. The transcript and a suggested follow-up are on the left. A draft and Meeting Q&A are on the right.">
+    </picture>
+  </a>
+</p>
 
 **During the call**, translations appear beneath each speaker’s words. Select **Explain latest turn** for a closer look at a comment, or ask *What next steps did we agree on?* in **Meeting Q&A**. You can pause and resume recording without closing the meeting.
 
@@ -60,7 +89,14 @@ Sam proposes a date for the review. Just below that line, aleX suggests two ques
 
 Enter the company, role and job description, then select your résumé and project retrospective. In this example, aleX suggests starting with the task users needed to finish. The retrospective helps you explain which dependencies affected the release and what you learned from the pilot.
 
-![Interview in the Mac demo. A question about release scope appears beside the candidate’s notes and screenshot controls.](./assets/screenshots/interview-en-light.png)
+<p align="center">
+  <a href="https://alexalwayswithme.com/product-ui/index.html?scene=interview&amp;lang=en&amp;theme=light">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/screenshots/interview-en-dark.png">
+      <img src="./assets/screenshots/interview-en-light.png" width="100%" alt="Interview in the Mac demo. A question about release scope appears beside the candidate’s notes and screenshot controls.">
+    </picture>
+  </a>
+</p>
 
 For a coding question, attach screenshots of the problem and test cases, then add a constraint like *Use Python with constant extra space.* Follow-up questions can refer to the selected materials and recent answers.
 
@@ -84,21 +120,30 @@ You can export HR Interview and Sales documents as Markdown. Focus works from yo
 - **Window controls.** Adjust the text size with **A−** and **A+**. Press <kbd>⌘</kbd> + <kbd>4</kbd> on macOS or <kbd>Ctrl</kbd> + <kbd>4</kbd> on Windows and Linux to hide or show aleX.
 - **Screen sharing.** On supported systems, Privacy Display asks the OS to exclude the window from screen sharing. Check the shared view in your calling app.
 
-## Brand assets
+## Star history and activity
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/alex-horizontal-reverse.svg">
-    <img src="./assets/brand/alex-horizontal-color.svg" width="200" alt="aleX logo">
-  </picture>
+  <a href="https://www.star-history.com/?repos=YichuanAlex%2FaleX&amp;type=date&amp;legend=top-left">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YichuanAlex/aleX/readme-stats/assets/stats/stars-en-dark.svg">
+      <img width="49%" src="https://raw.githubusercontent.com/YichuanAlex/aleX/readme-stats/assets/stats/stars-en-light.svg" alt="30-day GitHub star history. Open the interactive chart.">
+    </picture>
+  </a>
+  <a href="https://github.com/YichuanAlex/aleX/graphs/commit-activity">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YichuanAlex/aleX/readme-stats/assets/stats/commits-en-dark.svg">
+      <img width="49%" src="https://raw.githubusercontent.com/YichuanAlex/aleX/readme-stats/assets/stats/commits-en-light.svg" alt="Main branch commits per day for the past 30 days. Open GitHub Insights.">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-  <a href="./assets/brand/alex-mark-color.svg">Symbol</a> ·
-  <a href="./assets/brand/alex-horizontal-color.svg">Logo on light</a> ·
-  <a href="./assets/brand/alex-horizontal-reverse.svg">Logo on dark</a> ·
-  <a href="./assets/aleX-Lockup-2560x1440.png">Cover image</a>
+  <a href="https://www.star-history.com/?repos=YichuanAlex%2FaleX&amp;type=date&amp;legend=top-left">Explore star history ↗</a> ·
+  <a href="https://github.com/YichuanAlex/aleX/graphs/commit-activity">Commit activity ↗</a> ·
+  <a href="https://github.com/YichuanAlex/aleX/graphs/contributors">Contributors ↗</a>
 </p>
+
+The charts refresh daily in UTC. Stars are grouped by the date each current stargazer starred the project. Commits count changes to `main`.
 
 ---
 
