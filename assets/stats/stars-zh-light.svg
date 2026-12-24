@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="228" viewBox="0 0 440 228" role="img">
-<title>Star 趋势 · 0 · 2026-11-24 – 2026-12-23 UTC</title>
+<title>Star 趋势 · 0 · 2026-11-25 – 2026-12-24 UTC</title>
 <rect x=".5" y=".5" width="439" height="227" rx="17" fill="#fcfcff" stroke="#dedfeb"/>
 <g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
 <g transform="translate(24 21)" stroke="#7038d4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -15,7 +15,7 @@
 <path d="M28 181.0H41.24V181.0H54.48V181.0H67.72V181.0H80.97V181.0H94.21V181.0H107.45V181.0H120.69V181.0H133.93V181.0H147.17V181.0H160.41V181.0H173.66V181.0H186.9V181.0H200.14V181.0H213.38V181.0H226.62V181.0H239.86V181.0H253.1V181.0H266.34V181.0H279.59V181.0H292.83V181.0H306.07V181.0H319.31V181.0H332.55V181.0H345.79V181.0H359.03V181.0H372.28V181.0H385.52V181.0H398.76V181.0H412.0V181.0" stroke="#7038d4" stroke-width="3" fill="none" stroke-linejoin="round"/>
 <circle cx="412" cy="181.0" r="10" fill="#7038d4" fill-opacity=".14"/>
 <circle cx="412" cy="181.0" r="5" fill="#7038d4"/>
-<text x="28.0" y="211" text-anchor="start" fill="#5d647e" font-size="14">11/24</text>
-<text x="213.38" y="211" text-anchor="middle" fill="#5d647e" font-size="14">12/08</text>
-<text x="412.0" y="211" text-anchor="end" fill="#5d647e" font-size="14">12/23</text>
+<text x="28.0" y="211" text-anchor="start" fill="#5d647e" font-size="14">11/25</text>
+<text x="213.38" y="211" text-anchor="middle" fill="#5d647e" font-size="14">12/09</text>
+<text x="412.0" y="211" text-anchor="end" fill="#5d647e" font-size="14">12/24</text>
 </g></svg>
